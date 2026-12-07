@@ -98,7 +98,7 @@ export default function About() {
                   Location
                 </span>
 
-                <span className="font-semibold">Andhra Pradesh, India</span>
+                <span className="font-semibold">Bangalore, India</span>
               </div>
 
               <div className="flex justify-between">

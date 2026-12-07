@@ -11,20 +11,32 @@ export default function Footer() {
         <p className="mt-3 text-gray-400">Java Full Stack Developer</p>
 
         <div className="flex justify-center gap-8 text-3xl mt-8">
+          {/* GitHub */}
+
           <a
             href="https://github.com/karthik5-coder7"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
           >
-            <FaGithub className="hover:text-cyan-400" />
+            <FaGithub className="hover:text-cyan-400 transition" />
           </a>
 
-          <a href="#">
-            <FaLinkedin className="hover:text-cyan-400" />
+          {/* LinkedIn */}
+
+          <a
+            href="https://www.linkedin.com/in/karthik5-coder/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+          >
+            <FaLinkedin className="hover:text-cyan-400 transition" />
           </a>
 
-          <a href="mailto:karthikmodemkondagalla@gmail.com">
-            <FaEnvelope className="hover:text-cyan-400" />
+          {/* Email */}
+
+          <a href="mailto:karthikmodemkondagalla@gmail.com" aria-label="Email">
+            <FaEnvelope className="hover:text-cyan-400 transition" />
           </a>
         </div>
 

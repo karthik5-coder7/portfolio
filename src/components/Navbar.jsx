@@ -70,7 +70,7 @@ export default function Navbar() {
           </a>
 
           <a
-            href="/resume.pdf"
+            href="/MODEM KONDAGALLA KARTHIK RESUME.pdf"
             download
             className="flex items-center gap-2 px-5 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-purple-600 hover:scale-105 transition"
           >

@@ -5,7 +5,7 @@ const education = [
     degree: "B.Tech - Information Technology",
     college: "Sri Sai Institute of Technology and Science",
     year: "2023 - 2026",
-    score: "CGPA: 8.05",
+    score: "CGPA: 8.16",
   },
   {
     degree: "Diploma",
